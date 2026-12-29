@@ -30,11 +30,20 @@ india-rti-toolkit/
 │   │   ├── karnataka-form-a.md
 │   │   ├── delhi-rti-application.md
 │   │   ├── uttar-pradesh-rti-application.md
-│   │   └── tamil-nadu-rti-application.md
+│   │   ├── tamil-nadu-rti-application.md
+│   │   ├── kerala-rti-application.md
+│   │   ├── west-bengal-rti-application.md
+│   │   ├── gujarat-rti-application.md
+│   │   ├── rajasthan-rti-application.md
+│   │   └── andhra-pradesh-rti-application.md
 │   ├── hindi/
 │   │   ├── 01-general-rti-application-hi.md
 │   │   ├── 02-first-appeal-section-19-1-hi.md
 │   │   └── 03-bpl-fee-exempt-rti-hi.md
+│   ├── regional/
+│   │   ├── marathi-general-rti-application.md
+│   │   ├── tamil-general-rti-application.md
+│   │   └── kannada-general-rti-application.md
 │   └── topic-specific/
 │       ├── civic-roads-and-public-works.md
 │       ├── police-and-fir-status.md
