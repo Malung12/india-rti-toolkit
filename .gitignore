@@ -1,0 +1,17 @@
+# Generated drafts (avoid committing personal data)
+drafts/
+my_rti*.md
+my_rti*.txt
+*_draft.md
+*_draft.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
